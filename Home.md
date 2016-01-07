@@ -3,6 +3,7 @@ This is my own personal collection of Information/code/notes regarding SQL Serve
 ## Useful Queries
 * Data Dictionary Queries
 * Administration/Security
+
 ## Stored Procedure References/Guides
 * Cursors
 * Stored Procedures
