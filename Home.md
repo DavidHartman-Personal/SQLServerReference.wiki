@@ -1,6 +1,6 @@
 This is my own personal collection of Information/code/notes regarding SQL Server database development and administration. 
 
-## Useful Queries
+## [Useful Queries](https://github.com/DavidHartman-Personal/SQLServerReference/tree/master/UsefulQueries)
 * Data Dictionary Queries
 * Administration/Security
 
