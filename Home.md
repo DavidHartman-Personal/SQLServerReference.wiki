@@ -1,9 +1,12 @@
 This is my own personal collection of Information/code/notes regarding SQL Server database development and administration. 
 
-## Contents
-Useful Queries
-
-Stored Procedure References/Guides
+# Contents
+## Useful Queries
+* Cursors
+* Stored Procedures
+* Data Dictionary Queries
+* Administration/Security
+## Stored Procedure References/Guides
 
 
 Reference Links:
